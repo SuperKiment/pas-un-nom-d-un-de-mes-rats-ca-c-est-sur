@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ficimy87r1qf"]
+
+[node name="Game" type="Node3D" unique_id=381463448]
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="." unique_id=1892419244]
+offset_right = 40.0
+offset_bottom = 40.0
+stretch = true
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer" unique_id=2023319489]
+snap_2d_transforms_to_pixel = true
+snap_2d_vertices_to_pixel = true
+size = Vector2i(40, 40)
